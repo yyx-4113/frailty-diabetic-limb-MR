@@ -1,0 +1,122 @@
+{
+  "traits": {
+    "BMI": {
+      "file": "continuous-21001-both_sexes-irnt.tsv.bgz",
+      "gcst": "GCST90018947",
+      "n": 419163,
+      "ncase": null,
+      "ncontrol": null,
+      "desc": "BMI (inverse-rank normal transformed, EUR)",
+      "n_loci": 535,
+      "n_matched": 137
+    },
+    "T2D": {
+      "file": "phecode-250.2-both_sexes.tsv.bgz",
+      "gcst": "GCST006867",
+      "n": 418949,
+      "ncase": 22768,
+      "ncontrol": 396181,
+      "desc": "Type 2 diabetes phecode 250.2 (EUR)",
+      "n_loci": 139,
+      "n_matched": 136
+    },
+    "EDU": {
+      "file": "continuous-845-both_sexes.tsv.bgz",
+      "gcst": "GCST006442",
+      "n": 283575,
+      "ncase": null,
+      "ncontrol": null,
+      "desc": "Age completed full-time education (EUR)",
+      "n_loci": 1640,
+      "n_matched": 137
+    },
+    "CRP": {
+      "file": "biomarkers-30710-both_sexes-irnt.tsv.bgz",
+      "gcst": "GCST90029070",
+      "n": 400094,
+      "ncase": null,
+      "ncontrol": null,
+      "desc": "C-reactive protein (IRNT, EUR)",
+      "n_loci": 266,
+      "n_matched": 136
+    },
+    "GRIP": {
+      "file": "continuous-46-both_sexes-irnt.tsv.bgz",
+      "gcst": "GCST005235",
+      "n": 418776,
+      "ncase": null,
+      "ncontrol": null,
+      "desc": "Left hand grip strength (IRNT, EUR)",
+      "n_loci": 19,
+      "n_matched": 136
+    },
+    "WALK": {
+      "file": "continuous-924-both_sexes.tsv.bgz",
+      "gcst": "GCST011122",
+      "n": 417933,
+      "ncase": null,
+      "ncontrol": null,
+      "desc": "Usual walking pace (EUR)",
+      "n_loci": 75,
+      "n_matched": 136
+    }
+  },
+  "fi_positions": [
+    [
+      "6",
+      32684843
+    ],
+    [
+      "4",
+      3223644
+    ],
+    [
+      "7",
+      114678016
+    ],
+    [
+      "1",
+      210128698
+    ],
+    [
+      "3",
+      173396377
+    ],
+    [
+      "18",
+      41742675
+    ],
+    [
+      "10",
+      60125604
+    ],
+    [
+      "3",
+      50122411
+    ],
+    [
+      "2",
+      43924669
+    ],
+    [
+      "15",
+      41151726
+    ],
+    [
+      "11",
+      113014805
+    ],
+    [
+      "5",
+      104582136
+    ],
+    [
+      "15",
+      51971897
+    ],
+    [
+      "8",
+      22135291
+    ]
+  ]
+}

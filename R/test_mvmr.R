@@ -1,0 +1,8 @@
+library(MendelianRandomization)
+mv <- read.delim("results/mvmr_dataset.tsv", check.names = FALSE)
+bx <- as.matrix(mv[, c("b_FI", "b_BMI", "b_T2D", "b_EDU")])
+sebx <- as.matrix(mv[, c("se_FI", "se_BMI", "se_T2D", "se_EDU")])
+obj <- mr_mvinput(bx = bx, bxse = sebx, by = mv$beta_out, byse = mv$se_out)
+fit <- mr_mvivw(obj)
+print(slotNames(fit))
+print(fit)
