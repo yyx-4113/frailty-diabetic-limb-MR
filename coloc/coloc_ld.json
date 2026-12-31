@@ -1,0 +1,24 @@
+{
+ "source": "Ensembl REST 1000GENOMES:phase_3:EUR pairwise LD (GRCh38)",
+ "pairs": [
+  {
+   "v1": "rs9275160",
+   "v2": "rs9273344",
+   "r2": 0.101638,
+   "d_prime": 0.405164
+  },
+  {
+   "v1": "rs9273344",
+   "v2": "rs9273364",
+   "r2": 0.093117,
+   "d_prime": 0.443154
+  },
+  {
+   "v1": "rs9275160",
+   "v2": "rs9273364",
+   "r2": 0.11097,
+   "d_prime": 0.380661
+  }
+ ],
+ "note": "rs9275160 (FI lead instrument), rs9273344 (dual-associated variant), rs9273364 (DPAD lead reverse instrument)"
+}
