@@ -1,6 +1,10 @@
-# Frailty index and diabetic lower-limb complications: bidirectional and multivariable Mendelian randomization
+# Frailty index and diabetic lower-limb complications: bidirectional Mendelian randomization with HLA regional colocalization
 
-Reproducible analysis code, harmonised instrument tables, verified numerical outputs and figures for the manuscript *"Genetic relations between frailty index and diabetic lower-limb complications: a bidirectional and multivariable Mendelian randomization study using FinnGen and UK Biobank summary statistics"* (reported according to STROBE-MR). No individual-level data are included.
+Reproducible analysis code (`coloc/` added in v4.0 for HLA-DQB1/DRB1 regional colocalization and 1000G EUR pairwise LD), harmonised instrument tables, verified numerical outputs and figures for the manuscript *"Shared HLA architecture without variant-level colocalization explains the genetic relation between frailty index and diabetic lower-limb complications: bidirectional Mendelian randomization with regional colocalization"* (reported according to STROBE-MR). No individual-level data are included.
+
+## v4.0 regional colocalization
+
+`coloc/run_coloc.py` reproduces Wakefield/coloc posterior probabilities across 6,681 harmonised HLA variants (±500 kb of rs9275160; PP.H3=0.99999997, PP.H4=3.03×10⁻⁸), the dual-associated variant rs9273344 and the 1000G EUR pairwise LD among rs9275160, rs9273344 and rs9273364 (r²=0.093–0.111). Outputs: `coloc/coloc_results.json`, `coloc/coloc_ld.json`, `coloc/make_coloc_figure.py`, `figures/fig4_colocalization_hla.png`.
 
 ## Data sources (public summary statistics only)
 
